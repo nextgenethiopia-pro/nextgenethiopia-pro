@@ -63,7 +63,7 @@ Complete digital hospitality solutions engineered for Ethiopia's hotel industry:
 ---
 
 ### 📞 Contact & Official Channels
-* **Website:** [nextgenethiopia.com](https://nextgenethiopia.com) | [nextgen-ethiopia.web.app](https://nextgen-ethiopia.web.app)
+* **Website:** [nextgenethiopia.pro.et](https://nextgenethiopia.pro.et) 
 * **Email:** nextgenethiopia@gmail.com
 * **Phone / Support:** +251 967 870 090
 * **Telegram Channel:** [@next_gen_ethiopia](https://t.me/next_gen_ethiopia)
