@@ -4,7 +4,7 @@
   <p>A leading Ethiopian technology and innovation brand recognized for excellence in web and mobile application development, hospitality systems, and digital transformation services.</p>
 
   <p>
-    <a href="https://nextgenethiopia.com"><img src="https://img.shields.io/badge/Official_Website-nextgenethiopia.com-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
+    <a href="https://nextgenethiopia.pro.et"><img src="https://img.shields.io/badge/Official_Website-nextgenethiopia.com-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
     <a href="https://nextgen-ethiopia.web.app"><img src="https://img.shields.io/badge/Web_Portal-nextgen--ethiopia.web.app-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Web Portal"/></a>
     <a href="https://t.me/next_gen_ethiopia"><img src="https://img.shields.io/badge/Telegram-@next__gen__ethiopia-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
     <img src="https://img.shields.io/badge/Location-Ethiopia-078930?style=for-the-badge" alt="Location"/>
