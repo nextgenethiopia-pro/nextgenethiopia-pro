@@ -28,10 +28,10 @@
 | Platform / System | Live Portal | Overview & Key Capabilities | Tech Stack |
 | :--- | :--- | :--- | :--- |
 | **Acadia (`com.nextgenethiopia.acadia`)** | [Web & APK](https://nextgen-ethiopia.web.app/index.html#acadia) | Flagship mobile and web application distributed across official web channels, Telegram (`@acadia_app`), and Android marketplaces. | Android, HTML5, CSS3, JS, Firebase |
-| **NextGen Stores** | [nextgen-stores.web.app](https://nextgen-stores.web.app) | Production e-commerce platform featuring customer accounts, checkout, order tracking, and an administrative management dashboard. | HTML5, CSS3, JavaScript, Firebase |
-| **Ethio University & Ethio Edu** | [nextgenethiopia.com](https://nextgenethiopia.com) | Academic and educational web platforms tailored for Ethiopian university students and digital learning workflows. | HTML5, CSS3, JavaScript, Firestore |
-| **Tour Me** | [nextgenethiopia.com](https://nextgenethiopia.com) | Digital tourism and travel service portal connecting visitors with Ethiopian destinations and tour packages. | HTML5, CSS3, JavaScript, Firebase |
-| **Developer Community** | [nextgenethiopia.com](https://nextgenethiopia.com) | Hub and catalog for Ethiopian developers, software resources, and Android APK distribution. | Web Portal, Supabase, Firebase |
+| **NextGen Stores** | [nextgen-stores](https://nextgen-stores.web.app) | Production e-commerce platform featuring customer accounts, checkout, order tracking, and an administrative management dashboard. | HTML5, CSS3, JavaScript, Firebase |
+| **Ethio University & Ethio Edu** | [Ethio University ](https://nextgenethiopia.pro.et/ethio-university#university-catalog)) | Academic and educational web platforms tailored for Ethiopian university students and digital learning workflows. | HTML5, CSS3, JavaScript, Firestore |
+| **Tour Me** | [Tour Me](https://nextgenethiopia.pro.et/tour-me) | Digital tourism and travel service portal connecting visitors with Ethiopian destinations and tour packages. | HTML5, CSS3, JavaScript, Firebase |
+| **Developer Community** | [Team](https://nextgenethiopia.pro.et/team) | Hub and catalog for Ethiopian developers, software resources, and Android APK distribution. | Web Portal, Supabase, Firebase |
 
 ---
 
