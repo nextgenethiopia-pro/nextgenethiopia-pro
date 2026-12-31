@@ -1,69 +1,73 @@
+<!--
+  NextGen Ethiopia — GitHub profile README
+  Official website: https://nextgenethiopia.pro.et/
+-->
+
 <div align="center">
   <h1>NextGen Ethiopia</h1>
-  <h3>Driving Digital Transformation & Innovation — Building Ethiopia's Digital Future, One Solution at a Time</h3>
-  <p>A leading Ethiopian technology and innovation brand recognized for excellence in web and mobile application development, hospitality systems, and digital transformation services.</p>
+  <p><strong>Building practical digital solutions for Ethiopia and beyond.</strong></p>
+  <p>Software development · Web platforms · Android applications · Digital systems</p>
 
-  <p>
-    <a href="https://nextgenethiopia.pro.et"><img src="https://img.shields.io/badge/Official_Website-nextgenethiopia.com-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
-    <a href="https://nextgen-ethiopia.web.app"><img src="https://img.shields.io/badge/Web_Portal-nextgen--ethiopia.web.app-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Web Portal"/></a>
-    <a href="https://t.me/next_gen_ethiopia"><img src="https://img.shields.io/badge/Telegram-@next__gen__ethiopia-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
-    <img src="https://img.shields.io/badge/Location-Ethiopia-078930?style=for-the-badge" alt="Location"/>
-  </p>
+  <a href="https://nextgenethiopia.pro.et/"><img src="https://img.shields.io/badge/Website-nextgenethiopia.pro.et-093C5D?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official website"></a>
+  <a href="mailto:nextgenethiopia@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-493628?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://github.com/nextgenethiopia-pro"><img src="https://img.shields.io/badge/GitHub-Organization-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 </div>
 
 ---
 
-### 🌍 Mission & Vision
-* **Our Mission:** To build reliable, modern, and impactful digital solutions that support business growth and technological advancement in Ethiopia — empowering organizations with technology that drives real results.
-* **Our Vision:** To establish **NextGen Ethiopia** as a leading technology and innovation brand in Africa, recognized for excellence in web and mobile application development and digital transformation services.
-* **Core Values:**
-  * **Innovation with Purpose:** Leveraging modern technology to solve real-world challenges.
-  * **Collaborative Partnership:** Working alongside clients so their goals become our blueprint.
-  * **Reliable Excellence:** Delivering professional, high-quality, and production-ready systems.
+## About NextGen Ethiopia
+
+**NextGen Ethiopia** is an Ethiopian software and digital solutions initiative focused on designing, developing, and maintaining useful technology for education, businesses, and communities.
+
+We build with an emphasis on practical user needs, maintainable implementation, clear documentation, and reliable delivery.
+
+## What we work on
+
+- **Web development:** responsive websites, web applications, dashboards, and portals.
+- **Android development:** mobile applications and digital learning tools.
+- **Business systems:** booking, management, commerce, and workflow applications.
+- **Education technology:** digital learning experiences and academic resources.
+- **Integrations:** Firebase, APIs, automation, and connected services.
+- **Product design:** user interfaces, usability, and consistent product experiences.
+
+## Featured projects
+
+| Project | Description |
+| --- | --- |
+| [ACADIA](https://github.com/nextgenethiopia-pro/ACADIA) | Educational application project for Ethiopian students. |
+| [NextGen Stores](https://nextgen-stores.web.app/) | Online store and product catalogue platform. |
+| [NextGen Ethiopia website](https://nextgenethiopia.pro.et/) | Official company website and digital services portfolio. |
+| [Yas Bot](https://github.com/nextgenethiopia-pro/yas-bot) | Telegram bot project. |
+
+Explore our [repositories](https://github.com/nextgenethiopia-pro?tab=repositories) for source code, project documentation, and updates.
+
+## Technology
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,python,java,html,css,js,firebase,supabase,git,github,vscode&perline=6" alt="Technologies used across our projects">
+</div>
+
+Our project stacks vary by product and may include Flutter, Dart, Python, Java, JavaScript, HTML, CSS, Firebase, Supabase, REST APIs, and GitHub Actions.
+
+## Engineering principles
+
+- Build for real users and clearly defined requirements.
+- Keep repositories understandable and documentation useful.
+- Protect credentials, user data, and production environments.
+- Test changes before release and automate repeatable checks.
+- Prefer accessible, responsive, and maintainable solutions.
+- Be transparent about project status, capabilities, and limitations.
+
+## Work with us
+
+We welcome constructive collaboration, technical feedback, and contributions to our public projects. Before contributing, read the relevant repository's README and contribution guidance.
+
+- **Website:** [nextgenethiopia.pro.et](https://nextgenethiopia.pro.et/)
+- **Email:** [nextgenethiopia@gmail.com](mailto:nextgenethiopia@gmail.com)
+- **GitHub:** [@nextgenethiopia-pro](https://github.com/nextgenethiopia-pro)
 
 ---
 
-### 🏗️ Production Platforms & Digital Solutions
-
-| Platform / System | Live Portal | Overview & Key Capabilities | Tech Stack |
-| :--- | :--- | :--- | :--- |
-| **Acadia (`com.nextgenethiopia.acadia`)** | [Web & APK](https://nextgen-ethiopia.web.app/index.html#acadia) | Flagship mobile and web application distributed across official web channels, Telegram (`@acadia_app`), and Android marketplaces. | Android, HTML5, CSS3, JS, Firebase |
-| **NextGen Stores** | [nextgen-stores](https://nextgen-stores.web.app) | Production e-commerce platform featuring customer accounts, checkout, order tracking, and an administrative management dashboard. | HTML5, CSS3, JavaScript, Firebase |
-| **Ethio University & Ethio Edu** | [Ethio University ](https://nextgenethiopia.pro.et/ethio-university#university-catalog)) | Academic and educational web platforms tailored for Ethiopian university students and digital learning workflows. | HTML5, CSS3, JavaScript, Firestore |
-| **Tour Me** | [Tour Me](https://nextgenethiopia.pro.et/tour-me) | Digital tourism and travel service portal connecting visitors with Ethiopian destinations and tour packages. | HTML5, CSS3, JavaScript, Firebase |
-| **Developer Community** | [Team](https://nextgenethiopia.pro.et/team) | Hub and catalog for Ethiopian developers, software resources, and Android APK distribution. | Web Portal, Supabase, Firebase |
-
----
-
-### 🏨 Hospitality & Hotel Management Systems (5+ Hotels Powered)
-Complete digital hospitality solutions engineered for Ethiopia's hotel industry:
-
-| Hotel System | Live System | Core Modules |
-| :--- | :--- | :--- |
-| **Milkomi Hotel System** | [milkom-hotel.web.app](https://milkom-hotel.web.app) | Online Booking System, Room Allocation, Customer Database, Billing & Invoicing, Revenue Reporting |
-| **Senaf Hotel System** | [senaf-hotel.web.app](https://senaf-hotel.web.app) | Online Reservations, Availability Tracking, Guest Management, Payment Integrations, Analytics Dashboard |
-| **Desalegn Hotel System** | [desalegn-hotel.web.app](https://desalegn-hotel.web.app) | Integrated Booking Engine, Guest CRM, Real-time Sync, Restaurant POS, Event Scheduling |
-| **Adugna Gelata System** | [adugna-gelata-hotel.web.app](https://adugna-gelata-hotel.web.app) | Booking Portal, Automated Billing, Guest History Logs, Inventory Control, Housekeeping Reports |
-| **Farmland Hotel System** | [farmland-hotel.web.app](https://farmland-hotel.web.app) | Booking Portals, Room Operations, Guest Communications, Business Intelligence (BI), Financial Reporting |
-
----
-
-### 🛠️ Core Capabilities & Tech Stack
-
-**Services:** Digital Strategy • Web Development • Android App Development • UI/UX Design • Project Management
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-
----
-
-### 📞 Contact & Official Channels
-* **Website:** [nextgenethiopia.pro.et](https://nextgenethiopia.pro.et) 
-* **Email:** nextgenethiopia@gmail.com
-* **Phone / Support:** +251 967 870 090
-* **Telegram Channel:** [@next_gen_ethiopia](https://t.me/next_gen_ethiopia)
+<div align="center">
+  <sub>NextGen Ethiopia · Software and digital solutions · Ethiopia</sub>
+</div>
