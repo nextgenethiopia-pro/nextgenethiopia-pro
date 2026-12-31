@@ -13,6 +13,12 @@
   <a href="https://github.com/nextgenethiopia-pro"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 </div>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/nextgenethiopia-pro/nextgenethiopia-pro/main/assets/nextgen-ethiopia-animated-cover.svg" alt="NextGen Ethiopia animated profile cover" width="100%">
+</p>
+
+<p align="center"><em>Innovate · Develop · Empower — Building a Smarter Digital Ethiopia</em></p>
+
 ---
 
 ## About NextGen Ethiopia
