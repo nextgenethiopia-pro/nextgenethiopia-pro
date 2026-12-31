@@ -1,0 +1,40 @@
+name: Bug report
+description: Report a reproducible problem in a NextGen Ethiopia project
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Do not include passwords, tokens, private keys, or personal data."
+  - type: input
+    id: project
+    attributes:
+      label: Project / repository
+      placeholder: ACADIA, website, or repository name
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Describe the problem
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment / version
+      placeholder: Device, OS, browser, app version
+    validations:
+      required: false
