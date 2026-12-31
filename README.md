@@ -21,6 +21,20 @@
 
 We build with an emphasis on practical user needs, maintainable implementation, clear documentation, and reliable delivery.
 
+## Founder & Leadership
+
+<div align="center">
+  <h3><a href="https://nextgenethiopia.pro.et/team/firaol-tadesa">Firaol Tadesa Hirpha</a></h3>
+  <p><strong>CEO & Founder · NextGen Ethiopia</strong></p>
+  <p><a href="https://nextgenethiopia.pro.et/team/firaol-tadesa">View founder profile</a></p>
+</div>
+
+Firaol Tadesa Hirpha is the Founder and Chief Executive Officer of NextGen Ethiopia. A website and application developer, he leads the company's direction and its work on practical digital products for education, businesses, and organizations. His interests include software development, user experience, technology, innovation, and digital transformation in Ethiopia.
+
+His goal is to help turn real-world needs into useful, accessible, and maintainable digital solutions, while supporting the growth of Ethiopia's technology ecosystem.
+
+Read more about [Firaol Tadesa Hirpha — CEO & Founder](https://nextgenethiopia.pro.et/team/firaol-tadesa).
+
 ## Portfolio
 
 The projects below are drawn from the [official website portfolio](https://nextgenethiopia.pro.et/portfolio), [hotel solutions](https://nextgenethiopia.pro.et/hotels), and [case studies](https://nextgenethiopia.pro.et/case-study). Project availability and release status may differ; concepts and previews are identified as such.
