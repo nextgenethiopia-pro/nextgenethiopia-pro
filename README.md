@@ -116,7 +116,7 @@ Our project stacks vary by product and may include Flutter, Dart, Python, Java, 
 
 ## Work with us
 
-We welcome constructive collaboration, technical feedback, and contributions to our public projects. Before contributing, read the relevant repository's README and contribution guidance.
+We welcome constructive collaboration, technical feedback, and contributions to our public projects. Before contributing, read the relevant repository's README and contribution guidance. For this profile repository, start with the [contribution guide](CONTRIBUTING.md).
 
 - **Website:** [nextgenethiopia.pro.et](https://nextgenethiopia.pro.et/)
 - **Portfolio:** [Explore our projects](https://nextgenethiopia.pro.et/portfolio)
