@@ -26,3 +26,15 @@ Thank you for your interest in contributing.
 Use the GitHub issue templates where available. Include reproducible steps, expected behavior, actual behavior, and relevant environment details. Remove secrets and private data before sharing logs.
 
 By participating, you agree to communicate respectfully and constructively.
+
+## Contributor checklist
+
+Before submitting a pull request, confirm that:
+
+- [ ] The change is focused and solves the stated problem.
+- [ ] Documentation reflects any changed setup steps or behavior.
+- [ ] Relevant tests or manual checks have been completed.
+- [ ] No credentials, private data, or generated secrets are included.
+- [ ] The pull request explains what changed and how it was verified.
+
+If a check cannot be run, state that clearly in the pull request instead of implying it passed.
